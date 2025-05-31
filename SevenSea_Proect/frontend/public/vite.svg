@@ -1,0 +1,17 @@
+<svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Water waves -->
+  <path d="M4 32C8 28 12 28 16 32C20 36 24 36 28 32C32 28 36 28 40 32C41.3333 33.3333 42.6667 34 44 34" stroke="#4299E1" stroke-width="3" stroke-linecap="round"/>
+  <path d="M4 38C8 34 12 34 16 38C20 42 24 42 28 38C32 34 36 34 40 38C41.3333 39.3333 42.6667 40 44 40" stroke="#2B6CB0" stroke-width="3" stroke-linecap="round"/>
+  
+  <!-- Ship body -->
+  <path d="M18 24L14 32H34L30 24H18Z" fill="#3182CE"/>
+  <path d="M22 14V24H26V14L24 12L22 14Z" fill="#2B6CB0"/>
+  
+  <!-- Sail -->
+  <path d="M24 12L24 6C20 8 18 14 24 12Z" fill="#4299E1"/>
+  <path d="M24 12L24 6C28 8 30 14 24 12Z" fill="#63B3ED"/>
+  
+  <!-- Details -->
+  <circle cx="24" cy="17" r="1" fill="white"/>
+  <circle cx="24" cy="20" r="1" fill="white"/>
+</svg> 
